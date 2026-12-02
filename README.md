@@ -6,8 +6,8 @@
 
 | 序号 | 模块目录 | 核心能力 | 状态 |
 | :--- | :--- | :--- | :---: |
-| 01 | [`01-automations-bots`](./01-automations-bots/README.md) | 定时自动化（Automations）+ Slack / Gmail / Calendar / Drive / GitHub 联动 | ⬜ 待开始 |
-| 02 | [`02-handoff-search-accounts`](./02-handoff-search-accounts/README.md) | 轻量 Handoff、多 Agent 异构协作、历史会话全文检索与多账号切换 | ⬜ 待开始 |
+| 01 | [`01-automations-bots`](./01-automations-bots/README.md) | 定时自动化（Automations）+ Slack / Gmail / Calendar / Drive / GitHub 联动 | ✅ 完成 |
+| 02 | [`02-handoff-search-accounts`](./02-handoff-search-accounts/README.md) | 轻量 Handoff、多 Agent 异构协作、历史会话全文检索与多账号切换 | ✅ 完成 |
 | 03 | [`03-remote-recipes`](./03-remote-recipes/README.md) | 远程 Orca Runtime 配对（`serve` / `environment`）与 Per-Workspace 环境 Recipe | ⬜ 待开始 |
 | 04 | [`04-browser-annotations`](./04-browser-annotations/README.md) | 内置浏览器无障碍树自动化、多 Profile 隔离与页面批注闭环 | ⬜ 待开始 |
 | 05 | [`05-mobile-emulator`](./05-mobile-emulator/README.md) | iOS Simulator / Android 真机与模拟器直控（点击、手势、无障碍树、logcat） | ⬜ 待开始 |
